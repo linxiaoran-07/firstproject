@@ -1,1 +1,4 @@
-print(34232312)
+age = 24
+
+print(age)
+
